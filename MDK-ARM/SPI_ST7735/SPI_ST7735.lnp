@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"spi_st7735\startup_stm32f103xb.o"
+"spi_st7735\dht11.o"
+"spi_st7735\main.o"
+"spi_st7735\stm32f1xx_it.o"
+"spi_st7735\stm32f1xx_hal_msp.o"
+"spi_st7735\stm32f1xx_hal_gpio_ex.o"
+"spi_st7735\stm32f1xx_hal_spi.o"
+"spi_st7735\stm32f1xx_hal.o"
+"spi_st7735\stm32f1xx_hal_rcc.o"
+"spi_st7735\stm32f1xx_hal_rcc_ex.o"
+"spi_st7735\stm32f1xx_hal_gpio.o"
+"spi_st7735\stm32f1xx_hal_dma.o"
+"spi_st7735\stm32f1xx_hal_cortex.o"
+"spi_st7735\stm32f1xx_hal_pwr.o"
+"spi_st7735\stm32f1xx_hal_flash.o"
+"spi_st7735\stm32f1xx_hal_flash_ex.o"
+"spi_st7735\stm32f1xx_hal_exti.o"
+"spi_st7735\stm32f1xx_hal_tim.o"
+"spi_st7735\stm32f1xx_hal_tim_ex.o"
+"spi_st7735\stm32f1xx_hal_uart.o"
+"spi_st7735\system_stm32f1xx.o"
+--strict --scatter "SPI_ST7735\SPI_ST7735.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "SPI_ST7735.map" -o SPI_ST7735\SPI_ST7735.axf
